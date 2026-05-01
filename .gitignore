@@ -1,0 +1,61 @@
+# Data files (often large or sensitive)
+data/
+*.csv
+*.tsv
+*.json
+
+# Trained models (large binary files)
+models/
+*.pt
+*.bin
+*.ckpt
+
+# Results and logs
+results/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Environment variable files
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# AWS credentials and config
+.aws/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# HuggingFace cache
+.cache/
+transformers_cache/
